@@ -1,0 +1,73 @@
+country,year,case,n,world_thousand_usd,coverage_pct,first,second,third,cr1_pct,cr3_pct,hhi
+DEU,2019,world,133,17148342.38,100.0,"Other Asia, nes",United States,Malaysia,16.5708,46.3912,1001.8987
+DEU,2019,filtered,131,17148342.38,100.0,United States,Malaysia,China,19.0655,46.0579,1044.9175
+DEU,2019,normalized,133,17148342.38,100.0,"Other Asia, nes",United States,Malaysia,16.5708,46.3912,1001.8987
+DEU,2019,omit_leader,132,17148342.38,100.0,United States,Malaysia,China,19.0655,46.0579,1044.9174
+DEU,2020,world,124,13476333.35,100.0,"Other Asia, nes",United States,Malaysia,18.4396,47.8888,1056.7634
+DEU,2020,filtered,123,13476333.35,100.0,United States,Malaysia,China,18.7409,47.4162,1077.4718
+DEU,2020,normalized,124,13476333.35,100.0,"Other Asia, nes",United States,Malaysia,18.4396,47.8888,1056.7634
+DEU,2020,omit_leader,123,13476333.35,100.0,United States,Malaysia,China,18.7409,47.4162,1077.4718
+DEU,2021,world,148,17409413.98,100.0,"Other Asia, nes",Malaysia,United States,19.5217,45.619,1068.9457
+DEU,2021,filtered,147,17409413.98,100.0,Malaysia,United States,China,16.9278,47.188,1062.0259
+DEU,2021,normalized,148,17409413.98,100.0,"Other Asia, nes",Malaysia,United States,19.5217,45.619,1068.9457
+DEU,2021,omit_leader,147,17409413.98,100.0,Malaysia,United States,China,16.9278,47.188,1062.0259
+DEU,2022,world,155,23858807.03,100.0,"Other Asia, nes",Malaysia,China,21.1801,47.4416,1077.4705
+DEU,2022,filtered,154,23858807.03,100.0,Malaysia,China,United States,16.7232,45.0149,1012.2606
+DEU,2022,normalized,155,23858807.03,100.0,"Other Asia, nes",Malaysia,China,21.1801,47.4416,1077.4705
+DEU,2022,omit_leader,154,23858807.03,100.0,Malaysia,China,United States,16.7232,45.0149,1012.2606
+DEU,2023,world,150,25219956.58,100.0,"Other Asia, nes",Malaysia,China,22.5301,45.4535,1076.8593
+DEU,2023,filtered,149,25219956.58,100.0,Malaysia,China,Philippines,16.3339,39.8626,948.5056
+DEU,2023,normalized,150,25219956.58,100.0,"Other Asia, nes",Malaysia,China,22.5301,45.4535,1076.8593
+DEU,2023,omit_leader,149,25219956.58,100.0,Malaysia,China,Philippines,16.3339,39.8626,948.5056
+DEU,2024,world,151,18887981.67,100.0,"Other Asia, nes",Malaysia,China,22.542,47.9447,1096.4202
+DEU,2024,filtered,150,18887981.67,100.0,Malaysia,China,Philippines,19.2556,43.6207,980.5087
+DEU,2024,normalized,151,18887981.67,100.0,"Other Asia, nes",Malaysia,China,22.542,47.9447,1096.4202
+DEU,2024,omit_leader,150,18887981.67,100.0,Malaysia,China,Philippines,19.2556,43.6207,980.5087
+FRA,2019,world,138,4613823.05,100.0,"Other Asia, nes",Malaysia,United States,19.0416,45.6596,935.1803
+FRA,2019,filtered,136,4613823.05,100.0,Malaysia,United States,Germany,20.435,45.294,936.8644
+FRA,2019,normalized,138,4613823.05,100.0,"Other Asia, nes",Malaysia,United States,19.0416,45.6596,935.1803
+FRA,2019,omit_leader,137,4613823.05,100.0,Malaysia,United States,Germany,19.4905,43.2006,873.6259
+FRA,2020,world,132,3874344.74,100.0,"Other Asia, nes",Malaysia,Germany,20.7985,45.3558,986.543
+FRA,2020,filtered,130,3874344.74,100.0,Malaysia,Germany,China,19.6442,44.1044,960.4513
+FRA,2020,normalized,132,3874344.74,100.0,"Other Asia, nes",Malaysia,Germany,20.7985,45.3558,986.543
+FRA,2020,omit_leader,131,3874344.74,100.0,Malaysia,Germany,China,18.4129,41.3399,883.11
+FRA,2021,world,151,4961758.71,100.0,"Other Asia, nes",Malaysia,China,22.234,45.7531,1004.5771
+FRA,2021,filtered,149,4961758.71,100.0,Malaysia,China,Germany,17.3189,44.0245,912.126
+FRA,2021,normalized,151,4961758.71,100.0,"Other Asia, nes",Malaysia,China,22.234,45.7531,1004.5771
+FRA,2021,omit_leader,150,4961758.71,100.0,Malaysia,China,Germany,16.3345,41.5221,843.6908
+FRA,2022,world,143,5983800.71,100.0,"Other Asia, nes",Malaysia,China,26.1592,51.1026,1222.6081
+FRA,2022,filtered,141,5983800.71,100.0,Malaysia,China,"Korea, Rep.",20.3406,46.1113,1047.1108
+FRA,2022,normalized,143,5983800.71,100.0,"Other Asia, nes",Malaysia,China,26.1592,51.1026,1222.6082
+FRA,2022,omit_leader,142,5983800.71,100.0,Malaysia,China,"Korea, Rep.",19.6274,44.4946,987.2652
+FRA,2023,world,134,5159522.79,100.0,"Other Asia, nes","Korea, Rep.",Malaysia,31.1985,52.7005,1411.5875
+FRA,2023,filtered,132,5159522.79,100.0,"Korea, Rep.",Malaysia,Germany,16.6472,45.373,997.9978
+FRA,2023,normalized,134,5159522.79,100.0,"Other Asia, nes","Korea, Rep.",Malaysia,31.1985,52.7005,1411.5875
+FRA,2023,omit_leader,133,5159522.79,100.0,"Korea, Rep.",Malaysia,Germany,15.8169,43.1099,925.8036
+FRA,2024,world,137,3696426.2,100.0,"Other Asia, nes",Germany,Malaysia,31.4153,51.5593,1393.7905
+FRA,2024,filtered,135,3696426.2,100.0,Germany,Malaysia,"Korea, Rep.",16.9421,42.856,940.4365
+FRA,2024,normalized,137,3696426.2,100.0,"Other Asia, nes",Germany,Malaysia,31.4153,51.5593,1393.7904
+FRA,2024,omit_leader,136,3696426.2,100.0,Germany,Malaysia,"Korea, Rep.",15.8611,40.1216,864.9669
+ITA,2019,world,78,1588607.99,100.0,Germany,Netherlands,France,18.3864,50.2532,1023.4354
+ITA,2019,filtered,76,1588607.99,100.0,Germany,Netherlands,France,19.2116,52.5085,1097.427
+ITA,2019,normalized,78,1588607.99,100.0,Germany,Netherlands,France,18.3864,50.2532,1023.4354
+ITA,2019,omit_leader,77,1588607.99,100.0,Netherlands,France,Singapore,21.0028,47.2263,1028.9717
+ITA,2020,world,84,1694088.37,100.0,Germany,Netherlands,France,16.8267,46.399,972.2162
+ITA,2020,filtered,83,1694088.37,100.0,Germany,Netherlands,France,17.4269,48.0542,1030.0903
+ITA,2020,normalized,84,1694088.37,100.0,Germany,Netherlands,France,16.8267,46.399,972.2162
+ITA,2020,omit_leader,83,1694088.37,100.0,Netherlands,France,Ireland,19.2511,47.2733,996.0956
+ITA,2021,world,89,2217193.29,100.0,Germany,Netherlands,France,18.8472,46.8205,998.6144
+ITA,2021,filtered,87,2217193.29,100.0,Germany,Netherlands,France,19.6728,48.8715,1068.8306
+ITA,2021,normalized,89,2217193.29,100.0,Germany,Netherlands,France,18.8472,46.8205,998.6145
+ITA,2021,omit_leader,88,2217193.29,100.0,Netherlands,France,China,20.9975,44.8706,976.9507
+ITA,2022,world,88,2380039.19,100.0,Germany,Netherlands,France,21.2682,51.5258,1171.7349
+ITA,2022,filtered,86,2380039.19,100.0,Germany,Netherlands,France,22.3811,54.222,1270.2118
+ITA,2022,normalized,88,2380039.19,100.0,Germany,Netherlands,France,21.2682,51.5258,1171.7349
+ITA,2022,omit_leader,87,2380039.19,100.0,Netherlands,France,China,25.5668,50.1056,1160.566
+ITA,2023,world,90,2287666.6,100.0,Netherlands,Germany,France,22.8745,53.8512,1262.6572
+ITA,2023,filtered,88,2287666.6,100.0,Netherlands,Germany,France,24.0532,56.6261,1369.5877
+ITA,2023,normalized,90,2287666.6,100.0,Netherlands,Germany,France,22.8745,53.8512,1262.6572
+ITA,2023,omit_leader,89,2287666.6,100.0,Germany,France,Belgium,27.6146,50.6332,1243.0599
+ITA,2024,world,77,1682978.04,100.0,Germany,Netherlands,France,21.4445,50.6215,1141.8996
+ITA,2024,filtered,75,1682978.04,100.0,Germany,Netherlands,France,22.2358,52.4893,1214.1171
+ITA,2024,normalized,77,1682978.04,100.0,Germany,Netherlands,France,21.4445,50.6215,1141.8996
+ITA,2024,omit_leader,76,1682978.04,100.0,Netherlands,France,Singapore,23.9588,47.5327,1105.228
